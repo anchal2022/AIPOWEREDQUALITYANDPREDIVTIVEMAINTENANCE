@@ -1,0 +1,9 @@
+ultralytics==8.*
+flask==3.*
+flask_sqlalchemy==3.*
+flask-cors==4.*
+ultralytics==8.*
+numpy
+joblib
+psycopg2-binary
+python-dotenv

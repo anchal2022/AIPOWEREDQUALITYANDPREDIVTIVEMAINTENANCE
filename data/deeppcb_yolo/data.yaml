@@ -1,0 +1,5 @@
+# DeepPCB (absolute paths for Windows)
+train: C:/Users/DELL/Downloads/qualitytransactionsystem/data/deeppcb_yolo/images/train
+val:   C:/Users/DELL/Downloads/qualitytransactionsystem/data/deeppcb_yolo/images/val
+test:  C:/Users/DELL/Downloads/qualitytransactionsystem/data/deeppcb_yolo/images/test
+names: [open, short, mousebite, spur, copper, pin-hole]

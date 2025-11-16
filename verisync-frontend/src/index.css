@@ -1,0 +1,72 @@
+/* RESET VITE DEFAULT DARK THEME */
+/* Light UI for VeriSync Dashboard */
+
+/* Root variables */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* REMOVE DARK MODE */
+  color: #1f2937; /* normal text */
+  background-color: #f3f4f6; /* light grey background */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: #2563eb;
+  text-decoration: none;
+}
+a:hover {
+  color: #1d4ed8;
+}
+
+/* Body */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* REMOVE THIS → black centering behavior */
+  display: block;
+  place-items: unset;
+
+  background-color: #f3f4f6;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #2563eb; /* blue */
+  color: white;
+  cursor: pointer;
+  transition: box-shadow 0.25s;
+}
+
+button:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Remove Vite Light/Dark Auto-Theme */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #1f2937;
+    background-color: #f3f4f6;
+  }
+
+  button {
+    background-color: #2563eb;
+    color: white;
+  }
+}

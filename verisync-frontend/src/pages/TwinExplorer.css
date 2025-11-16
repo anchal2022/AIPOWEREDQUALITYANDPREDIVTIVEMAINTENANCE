@@ -1,0 +1,125 @@
+/* Main container – move content right of sidebar */
+.twin-container {
+  padding: 24px;
+  padding-left: 260px; /* sidebar 240px + gap */
+  min-height: 100vh;
+  background: #f3f4f6;
+  box-sizing: border-box;
+}
+
+.twin-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Search Box */
+.twin-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.twin-search input {
+  width: 350px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.twin-search button {
+  padding: 10px 20px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.twin-search button:hover {
+  background: #1e4dc7;
+}
+
+/* Error text */
+.twin-error {
+  margin-top: 4px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+/* Twin Details */
+.twin-box {
+  margin-top: 10px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  width: 600px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.twin-box h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.twin-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.twin-row span:first-child {
+  color: #6b7280;
+}
+
+/* Long hash wrap */
+.twin-hash-row {
+  align-items: flex-start;
+}
+
+.twin-hash {
+  max-width: 320px;
+  overflow-wrap: anywhere;
+}
+
+/* History Cards */
+.history-list {
+  margin-top: 12px;
+}
+
+.history-card {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .twin-container {
+    padding-left: 260px;
+    padding-right: 16px;
+  }
+
+  .twin-box {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .twin-search input {
+    width: 100%;
+  }
+}

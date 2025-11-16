@@ -1,0 +1,71 @@
+/* src/pages/PredictiveMaintenance.css */
+.pm-container {
+  padding: 20px;
+}
+
+.pm-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.pm-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+}
+
+.pm-form,
+.pm-result {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+}
+
+.pm-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.pm-group label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #4b5563;
+}
+
+.pm-group input,
+.pm-group select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.pm-btn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.pm-btn:hover {
+  background: #1e4dc7;
+}
+
+.pm-placeholder {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.pm-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}

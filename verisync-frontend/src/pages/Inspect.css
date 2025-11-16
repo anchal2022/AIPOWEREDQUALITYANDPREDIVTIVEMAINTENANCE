@@ -1,0 +1,179 @@
+/* Main container – adjust if you already add margin in App.css */
+.inspect-container {
+  padding: 24px;
+  padding-left: 260px; /* sidebar width (240) + gap */
+  min-height: 100vh;
+  background: #f3f4f6;
+  box-sizing: border-box;
+}
+
+.inspect-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Form + preview layout */
+.inspect-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* Form styling */
+.inspect-form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  width: 420px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.3);
+}
+
+/* Submit button */
+.inspect-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.inspect-btn:hover {
+  background: #1e50c8;
+}
+
+.inspect-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+/* Error text */
+.inspect-error {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+/* Preview card */
+.preview-box {
+  margin-top: 0;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.preview-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.preview-box img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Result card */
+.result-box {
+  margin-top: 25px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  width: 420px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.result-title {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.result-section {
+  margin-top: 10px;
+}
+
+.result-section h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin: 10px 0 8px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.result-row span:first-child {
+  color: #6b7280;
+}
+
+.hash-text {
+  max-width: 220px;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile responsive */
+@media (max-width: 900px) {
+  .inspect-container {
+    padding-left: 260px;
+    padding-right: 16px;
+  }
+
+  .inspect-layout {
+    flex-direction: column;
+  }
+
+  .preview-box,
+  .inspect-form,
+  .result-box {
+    width: 100%;
+    max-width: 480px;
+  }
+}
